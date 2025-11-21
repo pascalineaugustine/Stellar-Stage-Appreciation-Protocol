@@ -1,0 +1,11 @@
+[project]
+name = "stellar"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.stage]
+path = "contracts/stage.clar"
+depends_on = []
